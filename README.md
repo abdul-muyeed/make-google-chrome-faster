@@ -1,0 +1,1 @@
+# make-google-chrome-faster
